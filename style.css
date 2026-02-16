@@ -1,0 +1,72 @@
+/* the styles for the HTML elements */
+
+
+header {
+    background-color:#c0dfb9; 
+    height:10%;
+}
+
+nav {
+    background-color:#d4a8b5;
+    width:20%;
+    height:60%;
+    float:left;
+    color: rgb(75, 74, 74);
+}
+
+main {
+    background-color:#daf0f8;
+    height:80%;
+}
+
+footer {
+    background-color:#FFEBCD;
+    clear:both;
+    height:10%;
+}
+
+header h1 {
+
+    color: rgb(93, 83, 89);
+}
+
+a:visited {
+    color:rgb(221, 5, 181);
+}
+
+a:active {
+    color: orangered;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background: linear-gradient(135deg, #cce5ea, #c3cdd0);
+  color: rgb(0, 0, 0, 0.7);
+}
+
+#countdown {
+  background: rgba(0, 0, 0, 0.7);
+  padding: 40px 60px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  width: 40%;
+  margin-left: 25%;
+}
+
+#timer {
+  font-size: 3rem;
+  letter-spacing: 3px;
+}
+
+.timer-unit {
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-top: 10px;
+  display: inline;
+}
